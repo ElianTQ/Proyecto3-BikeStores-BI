@@ -1,0 +1,22 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36811.4 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{C9674DCB-5085-4A16-B785-4C70DD1589BD}") = "BikeStoresETL", "BikeStoresETL.dtproj", "{83C1C55C-45BE-56D0-02C4-0953288C947A}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Development|Default = Development|Default
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{83C1C55C-45BE-56D0-02C4-0953288C947A}.Development|Default.ActiveCfg = Development
+		{83C1C55C-45BE-56D0-02C4-0953288C947A}.Development|Default.Build.0 = Development
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {35E7B148-E4D3-4F87-9B7E-A559F6C911C8}
+	EndGlobalSection
+EndGlobal
