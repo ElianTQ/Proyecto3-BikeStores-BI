@@ -12,8 +12,8 @@
   DTS:ObjectName="Extract Stores"
   DTS:PackageType="5"
   DTS:ProtectionLevel="0"
-  DTS:VersionBuild="7"
-  DTS:VersionGUID="{7E66DB1D-EB67-4732-AAE3-70225273F6D5}">
+  DTS:VersionBuild="9"
+  DTS:VersionGUID="{25DCA6F4-3DC6-4BFB-83AA-D97035B35A01}">
   <DTS:Property
     DTS:Name="PackageFormatVersion">8</DTS:Property>
   <DTS:Variables />
@@ -592,31 +592,31 @@
       <GraphLayout
         Capacity="8" xmlns="clr-namespace:Microsoft.SqlServer.IntegrationServices.Designer.Model.Serialization;assembly=Microsoft.SqlServer.IntegrationServices.Graph" xmlns:mssgle="clr-namespace:Microsoft.SqlServer.Graph.LayoutEngine;assembly=Microsoft.SqlServer.Graph" xmlns:assembly="http://schemas.microsoft.com/winfx/2006/xaml">
         <NodeLayout
-          Size="142,42"
+          Size="141.525773195877,41.5670103092784"
           Id="Package\Copiar Stores"
           TopLeft="218,325" />
         <NodeLayout
-          Size="139,42"
+          Size="141.525773195877,41.5670103092784"
           Id="Package\Create Table"
           TopLeft="227,239" />
         <NodeLayout
-          Size="131,42"
+          Size="130.639175257732,41.5670103092784"
           Id="Package\Drop Table"
           TopLeft="229,137" />
         <EdgeLayout
           Id="Package.PrecedenceConstraints[Constraint]"
-          TopLeft="295.5,179">
+          TopLeft="296.041237113402,178.567010309278">
           <EdgeLayout.Curve>
             <mssgle:Curve
               StartConnector="{assembly:Null}"
-              EndConnector="0,60"
+              EndConnector="0,60.4329896907217"
               Start="0,0"
-              End="0,52.5">
+              End="0,52.9329896907217">
               <mssgle:Curve.Segments>
                 <mssgle:SegmentCollection
                   Capacity="5">
                   <mssgle:LineSegment
-                    End="0,52.5" />
+                    End="0,52.9329896907217" />
                 </mssgle:SegmentCollection>
               </mssgle:Curve.Segments>
             </mssgle:Curve>
@@ -627,18 +627,30 @@
         </EdgeLayout>
         <EdgeLayout
           Id="Package.PrecedenceConstraints[Constraint 1]"
-          TopLeft="292.75,281">
+          TopLeft="297.762886597938,280.567010309278">
           <EdgeLayout.Curve>
             <mssgle:Curve
               StartConnector="{assembly:Null}"
-              EndConnector="0,44"
+              EndConnector="-9,44.4329896907217"
               Start="0,0"
-              End="0,36.5">
+              End="-9,36.9329896907217">
               <mssgle:Curve.Segments>
                 <mssgle:SegmentCollection
                   Capacity="5">
                   <mssgle:LineSegment
-                    End="0,36.5" />
+                    End="0,18.2164948453608" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,18.2164948453608"
+                    Point2="0,22.2164948453608"
+                    Point3="-4,22.2164948453608" />
+                  <mssgle:LineSegment
+                    End="-5,22.2164948453608" />
+                  <mssgle:CubicBezierSegment
+                    Point1="-5,22.2164948453608"
+                    Point2="-9,22.2164948453608"
+                    Point3="-9,26.2164948453608" />
+                  <mssgle:LineSegment
+                    End="-9,36.9329896907217" />
                 </mssgle:SegmentCollection>
               </mssgle:Curve.Segments>
             </mssgle:Curve>
@@ -656,13 +668,13 @@
       <GraphLayout
         Capacity="4" xmlns="clr-namespace:Microsoft.SqlServer.IntegrationServices.Designer.Model.Serialization;assembly=Microsoft.SqlServer.IntegrationServices.Graph" xmlns:mssgle="clr-namespace:Microsoft.SqlServer.Graph.LayoutEngine;assembly=Microsoft.SqlServer.Graph" xmlns:assembly="http://schemas.microsoft.com/winfx/2006/xaml">
         <NodeLayout
-          Size="142,42"
-          Id="Package\Copiar Stores\Extraer datos"
-          TopLeft="128,72" />
-        <NodeLayout
-          Size="138,42"
+          Size="137.567010309279,41.5670103092784"
           Id="Package\Copiar Stores\Copiar datos"
           TopLeft="132,170" />
+        <NodeLayout
+          Size="141.525773195877,41.5670103092784"
+          Id="Package\Copiar Stores\Extraer datos"
+          TopLeft="128,72" />
         <EdgeLayout
           Id="Package\Copiar Stores.Paths[OLE DB Source Output]"
           TopLeft="200,114">
