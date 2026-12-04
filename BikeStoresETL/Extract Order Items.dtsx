@@ -12,20 +12,20 @@
   DTS:ObjectName="Extract Order Items"
   DTS:PackageType="5"
   DTS:ProtectionLevel="0"
-  DTS:VersionBuild="7"
-  DTS:VersionGUID="{E047F9C3-3D4B-4DB7-AEBB-F48B2550AA2C}">
+  DTS:VersionBuild="10"
+  DTS:VersionGUID="{A543E206-91E9-4EF8-8C94-00F12B6E1F1F}">
   <DTS:Property
     DTS:Name="PackageFormatVersion">8</DTS:Property>
   <DTS:Variables />
   <DTS:Executables>
     <DTS:Executable
-      DTS:refId="Package\Copiar Categories"
+      DTS:refId="Package\Copiar Order Items"
       DTS:CreationName="Microsoft.Pipeline"
       DTS:Description="Data Flow Task"
       DTS:DTSID="{84DB143E-6CAA-4BD1-AE3B-E256DFE824C4}"
       DTS:ExecutableType="Microsoft.Pipeline"
       DTS:LocaleID="-1"
-      DTS:ObjectName="Copiar Categories"
+      DTS:ObjectName="Copiar Order Items"
       DTS:TaskContact="Performs high-performance data extraction, transformation and loading;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved;http://www.microsoft.com/sql/support/default.asp;1">
       <DTS:Variables />
       <DTS:ObjectData>
@@ -33,7 +33,7 @@
           version="1">
           <components>
             <component
-              refId="Package\Copiar Categories\Copiar datos"
+              refId="Package\Copiar Order Items\Copiar datos"
               componentClassID="Microsoft.OLEDBDestination"
               contactInfo="OLE DB Destination;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved; http://www.microsoft.com/sql/support;4"
               description="OLE DB Destination"
@@ -90,7 +90,7 @@
               </properties>
               <connections>
                 <connection
-                  refId="Package\Copiar Categories\Copiar datos.Connections[OleDbConnection]"
+                  refId="Package\Copiar Order Items\Copiar datos.Connections[OleDbConnection]"
                   connectionManagerID="{FDF591AA-B7A1-431B-BF02-C279DED4AEAE}:external"
                   connectionManagerRefId="Project.ConnectionManagers[localhost.BikeStoresStage]"
                   description="The OLE DB runtime connection used to access the database."
@@ -98,79 +98,79 @@
               </connections>
               <inputs>
                 <input
-                  refId="Package\Copiar Categories\Copiar datos.Inputs[OLE DB Destination Input]"
+                  refId="Package\Copiar Order Items\Copiar datos.Inputs[OLE DB Destination Input]"
                   errorOrTruncationOperation="Insert"
                   errorRowDisposition="FailComponent"
                   hasSideEffects="true"
                   name="OLE DB Destination Input">
                   <inputColumns>
                     <inputColumn
-                      refId="Package\Copiar Categories\Copiar datos.Inputs[OLE DB Destination Input].Columns[order_id]"
+                      refId="Package\Copiar Order Items\Copiar datos.Inputs[OLE DB Destination Input].Columns[order_id]"
                       cachedDataType="i4"
                       cachedName="order_id"
-                      externalMetadataColumnId="Package\Copiar Categories\Copiar datos.Inputs[OLE DB Destination Input].ExternalColumns[order_id]"
-                      lineageId="Package\Copiar Categories\Extraer datos.Outputs[OLE DB Source Output].Columns[order_id]" />
+                      externalMetadataColumnId="Package\Copiar Order Items\Copiar datos.Inputs[OLE DB Destination Input].ExternalColumns[order_id]"
+                      lineageId="Package\Copiar Order Items\Extraer datos.Outputs[OLE DB Source Output].Columns[order_id]" />
                     <inputColumn
-                      refId="Package\Copiar Categories\Copiar datos.Inputs[OLE DB Destination Input].Columns[item_id]"
+                      refId="Package\Copiar Order Items\Copiar datos.Inputs[OLE DB Destination Input].Columns[item_id]"
                       cachedDataType="i4"
                       cachedName="item_id"
-                      externalMetadataColumnId="Package\Copiar Categories\Copiar datos.Inputs[OLE DB Destination Input].ExternalColumns[item_id]"
-                      lineageId="Package\Copiar Categories\Extraer datos.Outputs[OLE DB Source Output].Columns[item_id]" />
+                      externalMetadataColumnId="Package\Copiar Order Items\Copiar datos.Inputs[OLE DB Destination Input].ExternalColumns[item_id]"
+                      lineageId="Package\Copiar Order Items\Extraer datos.Outputs[OLE DB Source Output].Columns[item_id]" />
                     <inputColumn
-                      refId="Package\Copiar Categories\Copiar datos.Inputs[OLE DB Destination Input].Columns[product_id]"
+                      refId="Package\Copiar Order Items\Copiar datos.Inputs[OLE DB Destination Input].Columns[product_id]"
                       cachedDataType="i4"
                       cachedName="product_id"
-                      externalMetadataColumnId="Package\Copiar Categories\Copiar datos.Inputs[OLE DB Destination Input].ExternalColumns[product_id]"
-                      lineageId="Package\Copiar Categories\Extraer datos.Outputs[OLE DB Source Output].Columns[product_id]" />
+                      externalMetadataColumnId="Package\Copiar Order Items\Copiar datos.Inputs[OLE DB Destination Input].ExternalColumns[product_id]"
+                      lineageId="Package\Copiar Order Items\Extraer datos.Outputs[OLE DB Source Output].Columns[product_id]" />
                     <inputColumn
-                      refId="Package\Copiar Categories\Copiar datos.Inputs[OLE DB Destination Input].Columns[quantity]"
+                      refId="Package\Copiar Order Items\Copiar datos.Inputs[OLE DB Destination Input].Columns[quantity]"
                       cachedDataType="i4"
                       cachedName="quantity"
-                      externalMetadataColumnId="Package\Copiar Categories\Copiar datos.Inputs[OLE DB Destination Input].ExternalColumns[quantity]"
-                      lineageId="Package\Copiar Categories\Extraer datos.Outputs[OLE DB Source Output].Columns[quantity]" />
+                      externalMetadataColumnId="Package\Copiar Order Items\Copiar datos.Inputs[OLE DB Destination Input].ExternalColumns[quantity]"
+                      lineageId="Package\Copiar Order Items\Extraer datos.Outputs[OLE DB Source Output].Columns[quantity]" />
                     <inputColumn
-                      refId="Package\Copiar Categories\Copiar datos.Inputs[OLE DB Destination Input].Columns[list_price]"
+                      refId="Package\Copiar Order Items\Copiar datos.Inputs[OLE DB Destination Input].Columns[list_price]"
                       cachedDataType="numeric"
                       cachedName="list_price"
                       cachedPrecision="10"
                       cachedScale="2"
-                      externalMetadataColumnId="Package\Copiar Categories\Copiar datos.Inputs[OLE DB Destination Input].ExternalColumns[list_price]"
-                      lineageId="Package\Copiar Categories\Extraer datos.Outputs[OLE DB Source Output].Columns[list_price]" />
+                      externalMetadataColumnId="Package\Copiar Order Items\Copiar datos.Inputs[OLE DB Destination Input].ExternalColumns[list_price]"
+                      lineageId="Package\Copiar Order Items\Extraer datos.Outputs[OLE DB Source Output].Columns[list_price]" />
                     <inputColumn
-                      refId="Package\Copiar Categories\Copiar datos.Inputs[OLE DB Destination Input].Columns[discount]"
+                      refId="Package\Copiar Order Items\Copiar datos.Inputs[OLE DB Destination Input].Columns[discount]"
                       cachedDataType="numeric"
                       cachedName="discount"
                       cachedPrecision="4"
                       cachedScale="2"
-                      externalMetadataColumnId="Package\Copiar Categories\Copiar datos.Inputs[OLE DB Destination Input].ExternalColumns[discount]"
-                      lineageId="Package\Copiar Categories\Extraer datos.Outputs[OLE DB Source Output].Columns[discount]" />
+                      externalMetadataColumnId="Package\Copiar Order Items\Copiar datos.Inputs[OLE DB Destination Input].ExternalColumns[discount]"
+                      lineageId="Package\Copiar Order Items\Extraer datos.Outputs[OLE DB Source Output].Columns[discount]" />
                   </inputColumns>
                   <externalMetadataColumns
                     isUsed="True">
                     <externalMetadataColumn
-                      refId="Package\Copiar Categories\Copiar datos.Inputs[OLE DB Destination Input].ExternalColumns[order_id]"
+                      refId="Package\Copiar Order Items\Copiar datos.Inputs[OLE DB Destination Input].ExternalColumns[order_id]"
                       dataType="i4"
                       name="order_id" />
                     <externalMetadataColumn
-                      refId="Package\Copiar Categories\Copiar datos.Inputs[OLE DB Destination Input].ExternalColumns[item_id]"
+                      refId="Package\Copiar Order Items\Copiar datos.Inputs[OLE DB Destination Input].ExternalColumns[item_id]"
                       dataType="i4"
                       name="item_id" />
                     <externalMetadataColumn
-                      refId="Package\Copiar Categories\Copiar datos.Inputs[OLE DB Destination Input].ExternalColumns[product_id]"
+                      refId="Package\Copiar Order Items\Copiar datos.Inputs[OLE DB Destination Input].ExternalColumns[product_id]"
                       dataType="i4"
                       name="product_id" />
                     <externalMetadataColumn
-                      refId="Package\Copiar Categories\Copiar datos.Inputs[OLE DB Destination Input].ExternalColumns[quantity]"
+                      refId="Package\Copiar Order Items\Copiar datos.Inputs[OLE DB Destination Input].ExternalColumns[quantity]"
                       dataType="i4"
                       name="quantity" />
                     <externalMetadataColumn
-                      refId="Package\Copiar Categories\Copiar datos.Inputs[OLE DB Destination Input].ExternalColumns[list_price]"
+                      refId="Package\Copiar Order Items\Copiar datos.Inputs[OLE DB Destination Input].ExternalColumns[list_price]"
                       dataType="numeric"
                       name="list_price"
                       precision="10"
                       scale="2" />
                     <externalMetadataColumn
-                      refId="Package\Copiar Categories\Copiar datos.Inputs[OLE DB Destination Input].ExternalColumns[discount]"
+                      refId="Package\Copiar Order Items\Copiar datos.Inputs[OLE DB Destination Input].ExternalColumns[discount]"
                       dataType="numeric"
                       name="discount"
                       precision="4"
@@ -180,22 +180,22 @@
               </inputs>
               <outputs>
                 <output
-                  refId="Package\Copiar Categories\Copiar datos.Outputs[OLE DB Destination Error Output]"
+                  refId="Package\Copiar Order Items\Copiar datos.Outputs[OLE DB Destination Error Output]"
                   exclusionGroup="1"
                   isErrorOut="true"
                   name="OLE DB Destination Error Output"
-                  synchronousInputId="Package\Copiar Categories\Copiar datos.Inputs[OLE DB Destination Input]">
+                  synchronousInputId="Package\Copiar Order Items\Copiar datos.Inputs[OLE DB Destination Input]">
                   <outputColumns>
                     <outputColumn
-                      refId="Package\Copiar Categories\Copiar datos.Outputs[OLE DB Destination Error Output].Columns[ErrorCode]"
+                      refId="Package\Copiar Order Items\Copiar datos.Outputs[OLE DB Destination Error Output].Columns[ErrorCode]"
                       dataType="i4"
-                      lineageId="Package\Copiar Categories\Copiar datos.Outputs[OLE DB Destination Error Output].Columns[ErrorCode]"
+                      lineageId="Package\Copiar Order Items\Copiar datos.Outputs[OLE DB Destination Error Output].Columns[ErrorCode]"
                       name="ErrorCode"
                       specialFlags="1" />
                     <outputColumn
-                      refId="Package\Copiar Categories\Copiar datos.Outputs[OLE DB Destination Error Output].Columns[ErrorColumn]"
+                      refId="Package\Copiar Order Items\Copiar datos.Outputs[OLE DB Destination Error Output].Columns[ErrorColumn]"
                       dataType="i4"
-                      lineageId="Package\Copiar Categories\Copiar datos.Outputs[OLE DB Destination Error Output].Columns[ErrorColumn]"
+                      lineageId="Package\Copiar Order Items\Copiar datos.Outputs[OLE DB Destination Error Output].Columns[ErrorColumn]"
                       name="ErrorColumn"
                       specialFlags="2" />
                   </outputColumns>
@@ -204,7 +204,7 @@
               </outputs>
             </component>
             <component
-              refId="Package\Copiar Categories\Extraer datos"
+              refId="Package\Copiar Order Items\Extraer datos"
               componentClassID="Microsoft.OLEDBSource"
               contactInfo="OLE DB Source;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved; http://www.microsoft.com/sql/support;7"
               description="OLE DB Source"
@@ -253,7 +253,7 @@
               </properties>
               <connections>
                 <connection
-                  refId="Package\Copiar Categories\Extraer datos.Connections[OleDbConnection]"
+                  refId="Package\Copiar Order Items\Extraer datos.Connections[OleDbConnection]"
                   connectionManagerID="{5164CE70-6951-42BF-87D8-B49FD5A5DCD3}:external"
                   connectionManagerRefId="Project.ConnectionManagers[localhost.BikeStores]"
                   description="The OLE DB runtime connection used to access the database."
@@ -261,63 +261,63 @@
               </connections>
               <outputs>
                 <output
-                  refId="Package\Copiar Categories\Extraer datos.Outputs[OLE DB Source Output]"
+                  refId="Package\Copiar Order Items\Extraer datos.Outputs[OLE DB Source Output]"
                   name="OLE DB Source Output">
                   <outputColumns>
                     <outputColumn
-                      refId="Package\Copiar Categories\Extraer datos.Outputs[OLE DB Source Output].Columns[order_id]"
+                      refId="Package\Copiar Order Items\Extraer datos.Outputs[OLE DB Source Output].Columns[order_id]"
                       dataType="i4"
                       errorOrTruncationOperation="Conversion"
                       errorRowDisposition="FailComponent"
-                      externalMetadataColumnId="Package\Copiar Categories\Extraer datos.Outputs[OLE DB Source Output].ExternalColumns[order_id]"
-                      lineageId="Package\Copiar Categories\Extraer datos.Outputs[OLE DB Source Output].Columns[order_id]"
+                      externalMetadataColumnId="Package\Copiar Order Items\Extraer datos.Outputs[OLE DB Source Output].ExternalColumns[order_id]"
+                      lineageId="Package\Copiar Order Items\Extraer datos.Outputs[OLE DB Source Output].Columns[order_id]"
                       name="order_id"
                       truncationRowDisposition="FailComponent" />
                     <outputColumn
-                      refId="Package\Copiar Categories\Extraer datos.Outputs[OLE DB Source Output].Columns[item_id]"
+                      refId="Package\Copiar Order Items\Extraer datos.Outputs[OLE DB Source Output].Columns[item_id]"
                       dataType="i4"
                       errorOrTruncationOperation="Conversion"
                       errorRowDisposition="FailComponent"
-                      externalMetadataColumnId="Package\Copiar Categories\Extraer datos.Outputs[OLE DB Source Output].ExternalColumns[item_id]"
-                      lineageId="Package\Copiar Categories\Extraer datos.Outputs[OLE DB Source Output].Columns[item_id]"
+                      externalMetadataColumnId="Package\Copiar Order Items\Extraer datos.Outputs[OLE DB Source Output].ExternalColumns[item_id]"
+                      lineageId="Package\Copiar Order Items\Extraer datos.Outputs[OLE DB Source Output].Columns[item_id]"
                       name="item_id"
                       truncationRowDisposition="FailComponent" />
                     <outputColumn
-                      refId="Package\Copiar Categories\Extraer datos.Outputs[OLE DB Source Output].Columns[product_id]"
+                      refId="Package\Copiar Order Items\Extraer datos.Outputs[OLE DB Source Output].Columns[product_id]"
                       dataType="i4"
                       errorOrTruncationOperation="Conversion"
                       errorRowDisposition="FailComponent"
-                      externalMetadataColumnId="Package\Copiar Categories\Extraer datos.Outputs[OLE DB Source Output].ExternalColumns[product_id]"
-                      lineageId="Package\Copiar Categories\Extraer datos.Outputs[OLE DB Source Output].Columns[product_id]"
+                      externalMetadataColumnId="Package\Copiar Order Items\Extraer datos.Outputs[OLE DB Source Output].ExternalColumns[product_id]"
+                      lineageId="Package\Copiar Order Items\Extraer datos.Outputs[OLE DB Source Output].Columns[product_id]"
                       name="product_id"
                       truncationRowDisposition="FailComponent" />
                     <outputColumn
-                      refId="Package\Copiar Categories\Extraer datos.Outputs[OLE DB Source Output].Columns[quantity]"
+                      refId="Package\Copiar Order Items\Extraer datos.Outputs[OLE DB Source Output].Columns[quantity]"
                       dataType="i4"
                       errorOrTruncationOperation="Conversion"
                       errorRowDisposition="FailComponent"
-                      externalMetadataColumnId="Package\Copiar Categories\Extraer datos.Outputs[OLE DB Source Output].ExternalColumns[quantity]"
-                      lineageId="Package\Copiar Categories\Extraer datos.Outputs[OLE DB Source Output].Columns[quantity]"
+                      externalMetadataColumnId="Package\Copiar Order Items\Extraer datos.Outputs[OLE DB Source Output].ExternalColumns[quantity]"
+                      lineageId="Package\Copiar Order Items\Extraer datos.Outputs[OLE DB Source Output].Columns[quantity]"
                       name="quantity"
                       truncationRowDisposition="FailComponent" />
                     <outputColumn
-                      refId="Package\Copiar Categories\Extraer datos.Outputs[OLE DB Source Output].Columns[list_price]"
+                      refId="Package\Copiar Order Items\Extraer datos.Outputs[OLE DB Source Output].Columns[list_price]"
                       dataType="numeric"
                       errorOrTruncationOperation="Conversion"
                       errorRowDisposition="FailComponent"
-                      externalMetadataColumnId="Package\Copiar Categories\Extraer datos.Outputs[OLE DB Source Output].ExternalColumns[list_price]"
-                      lineageId="Package\Copiar Categories\Extraer datos.Outputs[OLE DB Source Output].Columns[list_price]"
+                      externalMetadataColumnId="Package\Copiar Order Items\Extraer datos.Outputs[OLE DB Source Output].ExternalColumns[list_price]"
+                      lineageId="Package\Copiar Order Items\Extraer datos.Outputs[OLE DB Source Output].Columns[list_price]"
                       name="list_price"
                       precision="10"
                       scale="2"
                       truncationRowDisposition="FailComponent" />
                     <outputColumn
-                      refId="Package\Copiar Categories\Extraer datos.Outputs[OLE DB Source Output].Columns[discount]"
+                      refId="Package\Copiar Order Items\Extraer datos.Outputs[OLE DB Source Output].Columns[discount]"
                       dataType="numeric"
                       errorOrTruncationOperation="Conversion"
                       errorRowDisposition="FailComponent"
-                      externalMetadataColumnId="Package\Copiar Categories\Extraer datos.Outputs[OLE DB Source Output].ExternalColumns[discount]"
-                      lineageId="Package\Copiar Categories\Extraer datos.Outputs[OLE DB Source Output].Columns[discount]"
+                      externalMetadataColumnId="Package\Copiar Order Items\Extraer datos.Outputs[OLE DB Source Output].ExternalColumns[discount]"
+                      lineageId="Package\Copiar Order Items\Extraer datos.Outputs[OLE DB Source Output].Columns[discount]"
                       name="discount"
                       precision="4"
                       scale="2"
@@ -326,29 +326,29 @@
                   <externalMetadataColumns
                     isUsed="True">
                     <externalMetadataColumn
-                      refId="Package\Copiar Categories\Extraer datos.Outputs[OLE DB Source Output].ExternalColumns[order_id]"
+                      refId="Package\Copiar Order Items\Extraer datos.Outputs[OLE DB Source Output].ExternalColumns[order_id]"
                       dataType="i4"
                       name="order_id" />
                     <externalMetadataColumn
-                      refId="Package\Copiar Categories\Extraer datos.Outputs[OLE DB Source Output].ExternalColumns[item_id]"
+                      refId="Package\Copiar Order Items\Extraer datos.Outputs[OLE DB Source Output].ExternalColumns[item_id]"
                       dataType="i4"
                       name="item_id" />
                     <externalMetadataColumn
-                      refId="Package\Copiar Categories\Extraer datos.Outputs[OLE DB Source Output].ExternalColumns[product_id]"
+                      refId="Package\Copiar Order Items\Extraer datos.Outputs[OLE DB Source Output].ExternalColumns[product_id]"
                       dataType="i4"
                       name="product_id" />
                     <externalMetadataColumn
-                      refId="Package\Copiar Categories\Extraer datos.Outputs[OLE DB Source Output].ExternalColumns[quantity]"
+                      refId="Package\Copiar Order Items\Extraer datos.Outputs[OLE DB Source Output].ExternalColumns[quantity]"
                       dataType="i4"
                       name="quantity" />
                     <externalMetadataColumn
-                      refId="Package\Copiar Categories\Extraer datos.Outputs[OLE DB Source Output].ExternalColumns[list_price]"
+                      refId="Package\Copiar Order Items\Extraer datos.Outputs[OLE DB Source Output].ExternalColumns[list_price]"
                       dataType="numeric"
                       name="list_price"
                       precision="10"
                       scale="2" />
                     <externalMetadataColumn
-                      refId="Package\Copiar Categories\Extraer datos.Outputs[OLE DB Source Output].ExternalColumns[discount]"
+                      refId="Package\Copiar Order Items\Extraer datos.Outputs[OLE DB Source Output].ExternalColumns[discount]"
                       dataType="numeric"
                       name="discount"
                       precision="4"
@@ -356,54 +356,54 @@
                   </externalMetadataColumns>
                 </output>
                 <output
-                  refId="Package\Copiar Categories\Extraer datos.Outputs[OLE DB Source Error Output]"
+                  refId="Package\Copiar Order Items\Extraer datos.Outputs[OLE DB Source Error Output]"
                   isErrorOut="true"
                   name="OLE DB Source Error Output">
                   <outputColumns>
                     <outputColumn
-                      refId="Package\Copiar Categories\Extraer datos.Outputs[OLE DB Source Error Output].Columns[order_id]"
+                      refId="Package\Copiar Order Items\Extraer datos.Outputs[OLE DB Source Error Output].Columns[order_id]"
                       dataType="i4"
-                      lineageId="Package\Copiar Categories\Extraer datos.Outputs[OLE DB Source Error Output].Columns[order_id]"
+                      lineageId="Package\Copiar Order Items\Extraer datos.Outputs[OLE DB Source Error Output].Columns[order_id]"
                       name="order_id" />
                     <outputColumn
-                      refId="Package\Copiar Categories\Extraer datos.Outputs[OLE DB Source Error Output].Columns[item_id]"
+                      refId="Package\Copiar Order Items\Extraer datos.Outputs[OLE DB Source Error Output].Columns[item_id]"
                       dataType="i4"
-                      lineageId="Package\Copiar Categories\Extraer datos.Outputs[OLE DB Source Error Output].Columns[item_id]"
+                      lineageId="Package\Copiar Order Items\Extraer datos.Outputs[OLE DB Source Error Output].Columns[item_id]"
                       name="item_id" />
                     <outputColumn
-                      refId="Package\Copiar Categories\Extraer datos.Outputs[OLE DB Source Error Output].Columns[product_id]"
+                      refId="Package\Copiar Order Items\Extraer datos.Outputs[OLE DB Source Error Output].Columns[product_id]"
                       dataType="i4"
-                      lineageId="Package\Copiar Categories\Extraer datos.Outputs[OLE DB Source Error Output].Columns[product_id]"
+                      lineageId="Package\Copiar Order Items\Extraer datos.Outputs[OLE DB Source Error Output].Columns[product_id]"
                       name="product_id" />
                     <outputColumn
-                      refId="Package\Copiar Categories\Extraer datos.Outputs[OLE DB Source Error Output].Columns[quantity]"
+                      refId="Package\Copiar Order Items\Extraer datos.Outputs[OLE DB Source Error Output].Columns[quantity]"
                       dataType="i4"
-                      lineageId="Package\Copiar Categories\Extraer datos.Outputs[OLE DB Source Error Output].Columns[quantity]"
+                      lineageId="Package\Copiar Order Items\Extraer datos.Outputs[OLE DB Source Error Output].Columns[quantity]"
                       name="quantity" />
                     <outputColumn
-                      refId="Package\Copiar Categories\Extraer datos.Outputs[OLE DB Source Error Output].Columns[list_price]"
+                      refId="Package\Copiar Order Items\Extraer datos.Outputs[OLE DB Source Error Output].Columns[list_price]"
                       dataType="numeric"
-                      lineageId="Package\Copiar Categories\Extraer datos.Outputs[OLE DB Source Error Output].Columns[list_price]"
+                      lineageId="Package\Copiar Order Items\Extraer datos.Outputs[OLE DB Source Error Output].Columns[list_price]"
                       name="list_price"
                       precision="10"
                       scale="2" />
                     <outputColumn
-                      refId="Package\Copiar Categories\Extraer datos.Outputs[OLE DB Source Error Output].Columns[discount]"
+                      refId="Package\Copiar Order Items\Extraer datos.Outputs[OLE DB Source Error Output].Columns[discount]"
                       dataType="numeric"
-                      lineageId="Package\Copiar Categories\Extraer datos.Outputs[OLE DB Source Error Output].Columns[discount]"
+                      lineageId="Package\Copiar Order Items\Extraer datos.Outputs[OLE DB Source Error Output].Columns[discount]"
                       name="discount"
                       precision="4"
                       scale="2" />
                     <outputColumn
-                      refId="Package\Copiar Categories\Extraer datos.Outputs[OLE DB Source Error Output].Columns[ErrorCode]"
+                      refId="Package\Copiar Order Items\Extraer datos.Outputs[OLE DB Source Error Output].Columns[ErrorCode]"
                       dataType="i4"
-                      lineageId="Package\Copiar Categories\Extraer datos.Outputs[OLE DB Source Error Output].Columns[ErrorCode]"
+                      lineageId="Package\Copiar Order Items\Extraer datos.Outputs[OLE DB Source Error Output].Columns[ErrorCode]"
                       name="ErrorCode"
                       specialFlags="1" />
                     <outputColumn
-                      refId="Package\Copiar Categories\Extraer datos.Outputs[OLE DB Source Error Output].Columns[ErrorColumn]"
+                      refId="Package\Copiar Order Items\Extraer datos.Outputs[OLE DB Source Error Output].Columns[ErrorColumn]"
                       dataType="i4"
-                      lineageId="Package\Copiar Categories\Extraer datos.Outputs[OLE DB Source Error Output].Columns[ErrorColumn]"
+                      lineageId="Package\Copiar Order Items\Extraer datos.Outputs[OLE DB Source Error Output].Columns[ErrorColumn]"
                       name="ErrorColumn"
                       specialFlags="2" />
                   </outputColumns>
@@ -414,10 +414,10 @@
           </components>
           <paths>
             <path
-              refId="Package\Copiar Categories.Paths[OLE DB Source Output]"
-              endId="Package\Copiar Categories\Copiar datos.Inputs[OLE DB Destination Input]"
+              refId="Package\Copiar Order Items.Paths[OLE DB Source Output]"
+              endId="Package\Copiar Order Items\Copiar datos.Inputs[OLE DB Destination Input]"
               name="OLE DB Source Output"
-              startId="Package\Copiar Categories\Extraer datos.Outputs[OLE DB Source Output]" />
+              startId="Package\Copiar Order Items\Extraer datos.Outputs[OLE DB Source Output]" />
           </paths>
         </pipeline>
       </DTS:ObjectData>
@@ -471,7 +471,7 @@
       DTS:From="Package\Create Table"
       DTS:LogicalAnd="True"
       DTS:ObjectName="Constraint 1"
-      DTS:To="Package\Copiar Categories" />
+      DTS:To="Package\Copiar Order Items" />
   </DTS:PrecedenceConstraints>
   <DTS:DesignTimeProperties><![CDATA[<?xml version="1.0"?>
 <!--This CDATA section contains the layout information of the package. The section includes information such as (x,y) coordinates, width, and height.-->
@@ -486,8 +486,8 @@
       <GraphLayout
         Capacity="8" xmlns="clr-namespace:Microsoft.SqlServer.IntegrationServices.Designer.Model.Serialization;assembly=Microsoft.SqlServer.IntegrationServices.Graph" xmlns:mssgle="clr-namespace:Microsoft.SqlServer.Graph.LayoutEngine;assembly=Microsoft.SqlServer.Graph" xmlns:assembly="http://schemas.microsoft.com/winfx/2006/xaml">
         <NodeLayout
-          Size="162,42"
-          Id="Package\Copiar Categories"
+          Size="169,42"
+          Id="Package\Copiar Order Items"
           TopLeft="218,325" />
         <NodeLayout
           Size="139,42"
@@ -521,7 +521,7 @@
         </EdgeLayout>
         <EdgeLayout
           Id="Package.PrecedenceConstraints[Constraint 1]"
-          TopLeft="297.75,281">
+          TopLeft="299.5,281">
           <EdgeLayout.Curve>
             <mssgle:Curve
               StartConnector="{assembly:Null}"
@@ -545,20 +545,20 @@
     </LayoutInfo>
   </Package>
   <TaskHost
-    design-time-name="Package\Copiar Categories">
+    design-time-name="Package\Copiar Order Items">
     <LayoutInfo>
       <GraphLayout
         Capacity="4" xmlns="clr-namespace:Microsoft.SqlServer.IntegrationServices.Designer.Model.Serialization;assembly=Microsoft.SqlServer.IntegrationServices.Graph" xmlns:mssgle="clr-namespace:Microsoft.SqlServer.Graph.LayoutEngine;assembly=Microsoft.SqlServer.Graph" xmlns:assembly="http://schemas.microsoft.com/winfx/2006/xaml">
         <NodeLayout
           Size="142,42"
-          Id="Package\Copiar Categories\Extraer datos"
+          Id="Package\Copiar Order Items\Extraer datos"
           TopLeft="128,72" />
         <NodeLayout
           Size="138,42"
-          Id="Package\Copiar Categories\Copiar datos"
+          Id="Package\Copiar Order Items\Copiar datos"
           TopLeft="131,170" />
         <EdgeLayout
-          Id="Package\Copiar Categories.Paths[OLE DB Source Output]"
+          Id="Package\Copiar Order Items.Paths[OLE DB Source Output]"
           TopLeft="199.5,114">
           <EdgeLayout.Curve>
             <mssgle:Curve
@@ -583,7 +583,7 @@
     </LayoutInfo>
   </TaskHost>
   <PipelineComponentMetadata
-    design-time-name="Package\Copiar Categories\Copiar datos">
+    design-time-name="Package\Copiar Order Items\Copiar datos">
     <Properties>
       <Property>
         <Name>DataSourceViewID</Name>
@@ -596,7 +596,7 @@
     </Properties>
   </PipelineComponentMetadata>
   <PipelineComponentMetadata
-    design-time-name="Package\Copiar Categories\Extraer datos">
+    design-time-name="Package\Copiar Order Items\Extraer datos">
     <Properties>
       <Property>
         <Name>DataSourceViewID</Name>
