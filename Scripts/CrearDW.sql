@@ -17,19 +17,19 @@ CREATE TABLE dbo.DimDate (
     [Year]       INT          NOT NULL,
     [Quarter]    TINYINT      NOT NULL,
     [Month]      TINYINT      NOT NULL,
-    MonthName    NVARCHAR(20) NOT NULL,
+    MonthName     VARCHAR(20) NOT NULL,
     [Day]        TINYINT      NOT NULL,
     DayOfWeekNum TINYINT      NOT NULL,
-    DayName      NVARCHAR(20) NOT NULL
+    DayName       VARCHAR(20) NOT NULL
 );
 GO
 
 CREATE TABLE dbo.DimProduct (
     ProductKey   INT IDENTITY(1,1) PRIMARY KEY,
     ProductID    INT           NOT NULL,
-    ProductName  NVARCHAR(255) NOT NULL,
-    BrandName    NVARCHAR(255) NOT NULL,
-    CategoryName NVARCHAR(255) NOT NULL,
+    ProductName   VARCHAR(255) NOT NULL,
+    BrandName     VARCHAR(255) NOT NULL,
+    CategoryName  VARCHAR(255) NOT NULL,
     ModelYear    SMALLINT      NOT NULL,
     ListPrice    DECIMAL(10,2) NOT NULL
 );
@@ -39,13 +39,13 @@ GO
 CREATE TABLE dbo.DimStore (
     StoreKey  INT IDENTITY(1,1) PRIMARY KEY,
     StoreID   INT           NOT NULL,
-    StoreName NVARCHAR(255) NOT NULL,
-    Phone     NVARCHAR(25)  NULL,
-    Email     NVARCHAR(255) NULL,
-    Street    NVARCHAR(255) NULL,
-    City      NVARCHAR(255) NULL,
-    [State]   NVARCHAR(10)  NULL,
-    ZipCode   NVARCHAR(10)  NULL
+    StoreName  VARCHAR(255) NOT NULL,
+    Phone      VARCHAR(25)  NULL,
+    Email      VARCHAR(255) NULL,
+    Street     VARCHAR(255) NULL,
+    City       VARCHAR(255) NULL,
+    [State]    VARCHAR(10)  NULL,
+    ZipCode    VARCHAR(10)  NULL
 );
 CREATE UNIQUE INDEX UX_DimStore_StoreID ON dbo.DimStore (StoreID);
 GO
@@ -54,7 +54,7 @@ CREATE TABLE dbo.DimOrder (
     OrderKey        INT IDENTITY(1,1) PRIMARY KEY,
     OrderID         INT          NOT NULL,
     OrderStatus     TINYINT      NOT NULL,
-    OrderStatusDesc NVARCHAR(20) NOT NULL
+    OrderStatusDesc  VARCHAR(20) NOT NULL
 );
 CREATE UNIQUE INDEX UX_DimOrder_OrderID ON dbo.DimOrder (OrderID);
 GO
@@ -62,13 +62,13 @@ GO
 CREATE TABLE dbo.DimCustomer (
     CustomerKey INT IDENTITY(1,1) PRIMARY KEY,
     CustomerID  INT           NOT NULL,
-    FullName    NVARCHAR(512) NOT NULL,
-    Phone       NVARCHAR(25)  NULL,
-    Email       NVARCHAR(255) NULL,
-    Street      NVARCHAR(255) NULL,
-    City        NVARCHAR(255) NULL,
-    [State]     NVARCHAR(25)  NULL,
-    Zip         NVARCHAR(10)  NULL,
+    FullName     VARCHAR(512) NOT NULL,
+    Phone        VARCHAR(25)  NULL,
+    Email        VARCHAR(255) NULL,
+    Street       VARCHAR(255) NULL,
+    City         VARCHAR(255) NULL,
+    [State]      VARCHAR(25)  NULL,
+    ZipCode      VARCHAR(10)  NULL,
     StartDate   DATE          NOT NULL,
     EndDate     DATE          NULL
 );
@@ -78,12 +78,12 @@ GO
 CREATE TABLE dbo.DimStaff (
     StaffKey    INT IDENTITY(1,1) PRIMARY KEY,
     StaffID     INT           NOT NULL,
-    FullName    NVARCHAR(512) NOT NULL,
-    Email       NVARCHAR(255) NULL,
-    Phone       NVARCHAR(25)  NULL,
-    StoreName   NVARCHAR(255) NULL,
+    FullName     VARCHAR(512) NOT NULL,
+    Email        VARCHAR(255) NULL,
+    Phone        VARCHAR(25)  NULL,
+    StoreName    VARCHAR(255) NULL,
     Active      TINYINT       NOT NULL,
-    ManagerName NVARCHAR(512) NULL,
+    ManagerName  VARCHAR(512) NULL,
     StartDate   DATE          NOT NULL,
     EndDate     DATE          NULL
 );
@@ -124,7 +124,7 @@ GO
 ;WITH Fechas AS (
     SELECT CAST('2016-01-01' AS DATE) AS d
     UNION ALL
-    SELECT DATEADD(DAY, 1, d) FROM Fechas WHERE d < '2018-12-31'
+    SELECT DATEADD(DAY, 1, d) FROM Fechas WHERE d < '2030-12-31'
 )
 INSERT INTO dbo.DimDate (DateKey, FullDate, [Year], [Quarter], [Month], MonthName, [Day], DayOfWeekNum, DayName)
 SELECT YEAR(d) * 10000 + MONTH(d) * 100 + DAY(d),
