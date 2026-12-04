@@ -38,6 +38,7 @@
           <SSIS:Package SSIS:Name="Extract Staffs.dtsx" SSIS:EntryPoint="1" />
           <SSIS:Package SSIS:Name="Extract Orders.dtsx" SSIS:EntryPoint="1" />
           <SSIS:Package SSIS:Name="Extract Order Items.dtsx" SSIS:EntryPoint="1" />
+          <SSIS:Package SSIS:Name="Dim Product.dtsx" SSIS:EntryPoint="1" />
         </SSIS:Packages>
         <SSIS:ConnectionManagers>
           <SSIS:ConnectionManager SSIS:Name="localhost.BikeStores.conmgr" />
@@ -617,10 +618,10 @@
                 <SSIS:Property SSIS:Name="Name">Extract Orders</SSIS:Property>
                 <SSIS:Property SSIS:Name="VersionMajor">1</SSIS:Property>
                 <SSIS:Property SSIS:Name="VersionMinor">0</SSIS:Property>
-                <SSIS:Property SSIS:Name="VersionBuild">7</SSIS:Property>
+                <SSIS:Property SSIS:Name="VersionBuild">11</SSIS:Property>
                 <SSIS:Property SSIS:Name="VersionComments">
                 </SSIS:Property>
-                <SSIS:Property SSIS:Name="VersionGUID">{A4A75BBE-5E6B-4DCD-A9B8-7A729FC58D19}</SSIS:Property>
+                <SSIS:Property SSIS:Name="VersionGUID">{DAA97A73-FD50-4F14-B312-A26408FB4B13}</SSIS:Property>
                 <SSIS:Property SSIS:Name="PackageFormatVersion">8</SSIS:Property>
                 <SSIS:Property SSIS:Name="Description">
                 </SSIS:Property>
@@ -634,10 +635,27 @@
                 <SSIS:Property SSIS:Name="Name">Extract Order Items</SSIS:Property>
                 <SSIS:Property SSIS:Name="VersionMajor">1</SSIS:Property>
                 <SSIS:Property SSIS:Name="VersionMinor">0</SSIS:Property>
-                <SSIS:Property SSIS:Name="VersionBuild">6</SSIS:Property>
+                <SSIS:Property SSIS:Name="VersionBuild">10</SSIS:Property>
                 <SSIS:Property SSIS:Name="VersionComments">
                 </SSIS:Property>
-                <SSIS:Property SSIS:Name="VersionGUID">{29D28D59-DDC0-485A-BBD3-F61185D480B6}</SSIS:Property>
+                <SSIS:Property SSIS:Name="VersionGUID">{A543E206-91E9-4EF8-8C94-00F12B6E1F1F}</SSIS:Property>
+                <SSIS:Property SSIS:Name="PackageFormatVersion">8</SSIS:Property>
+                <SSIS:Property SSIS:Name="Description">
+                </SSIS:Property>
+                <SSIS:Property SSIS:Name="ProtectionLevel">0</SSIS:Property>
+              </SSIS:Properties>
+              <SSIS:Parameters />
+            </SSIS:PackageMetaData>
+            <SSIS:PackageMetaData SSIS:Name="Dim Product.dtsx">
+              <SSIS:Properties>
+                <SSIS:Property SSIS:Name="ID">{58704906-BD40-4600-9D9E-BAFFDB46B7DE}</SSIS:Property>
+                <SSIS:Property SSIS:Name="Name">Dim Product</SSIS:Property>
+                <SSIS:Property SSIS:Name="VersionMajor">1</SSIS:Property>
+                <SSIS:Property SSIS:Name="VersionMinor">0</SSIS:Property>
+                <SSIS:Property SSIS:Name="VersionBuild">3</SSIS:Property>
+                <SSIS:Property SSIS:Name="VersionComments">
+                </SSIS:Property>
+                <SSIS:Property SSIS:Name="VersionGUID">{E23E49F0-EAE2-4CE8-9E28-4849BDAFF1A3}</SSIS:Property>
                 <SSIS:Property SSIS:Name="PackageFormatVersion">8</SSIS:Property>
                 <SSIS:Property SSIS:Name="Description">
                 </SSIS:Property>
