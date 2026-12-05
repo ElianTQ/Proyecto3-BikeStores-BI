@@ -12,8 +12,8 @@
   DTS:ObjectName="Orquestador"
   DTS:PackageType="5"
   DTS:ProtectionLevel="0"
-  DTS:VersionBuild="11"
-  DTS:VersionGUID="{705E5881-9C12-42DC-90A8-4A7C09AC858D}">
+  DTS:VersionBuild="13"
+  DTS:VersionGUID="{A7AAFFF7-B528-42B4-9441-3F40FCDA2CF3}">
   <DTS:Property
     DTS:Name="PackageFormatVersion">8</DTS:Property>
   <DTS:Variables />
@@ -275,7 +275,42 @@
       DTS:LocaleID="-1"
       DTS:ObjectName="Hechos">
       <DTS:Variables />
-      <DTS:Executables />
+      <DTS:Executables>
+        <DTS:Executable
+          DTS:refId="Package\Hechos\Fact Inventory"
+          DTS:CreationName="Microsoft.ExecutePackageTask"
+          DTS:Description="Execute Package Task"
+          DTS:DTSID="{74F2B3E5-DFBF-4092-ACFE-1DB28CA9A768}"
+          DTS:ExecutableType="Microsoft.ExecutePackageTask"
+          DTS:LocaleID="-1"
+          DTS:ObjectName="Fact Inventory"
+          DTS:TaskContact="Microsoft Corporation; Microsoft SQL Server; Microsoft Corporation; All Rights Reserved;http://www.microsoft.com/sql/support/default.asp;1">
+          <DTS:Variables />
+          <DTS:ObjectData>
+            <ExecutePackageTask>
+              <UseProjectReference>True</UseProjectReference>
+              <PackageName>Fact Inventory.dtsx</PackageName>
+            </ExecutePackageTask>
+          </DTS:ObjectData>
+        </DTS:Executable>
+        <DTS:Executable
+          DTS:refId="Package\Hechos\Fact Sales"
+          DTS:CreationName="Microsoft.ExecutePackageTask"
+          DTS:Description="Execute Package Task"
+          DTS:DTSID="{229261EB-A984-4488-86B6-38065A7AF47A}"
+          DTS:ExecutableType="Microsoft.ExecutePackageTask"
+          DTS:LocaleID="-1"
+          DTS:ObjectName="Fact Sales"
+          DTS:TaskContact="Microsoft Corporation; Microsoft SQL Server; Microsoft Corporation; All Rights Reserved;http://www.microsoft.com/sql/support/default.asp;1">
+          <DTS:Variables />
+          <DTS:ObjectData>
+            <ExecutePackageTask>
+              <UseProjectReference>True</UseProjectReference>
+              <PackageName>Fact Sales.dtsx</PackageName>
+            </ExecutePackageTask>
+          </DTS:ObjectData>
+        </DTS:Executable>
+      </DTS:Executables>
     </DTS:Executable>
   </DTS:Executables>
   <DTS:PrecedenceConstraints>
@@ -309,82 +344,90 @@
       <GraphLayout
         Capacity="32" xmlns="clr-namespace:Microsoft.SqlServer.IntegrationServices.Designer.Model.Serialization;assembly=Microsoft.SqlServer.IntegrationServices.Graph" xmlns:mssgle="clr-namespace:Microsoft.SqlServer.Graph.LayoutEngine;assembly=Microsoft.SqlServer.Graph" xmlns:assembly="http://schemas.microsoft.com/winfx/2006/xaml">
         <NodeLayout
-          Size="160,42"
-          Id="Package\Extract\Extract Categories"
-          TopLeft="21,18.9090909090909" />
+          Size="183.092783505155,41.5670103092784"
+          Id="Package\Dimensiones\Dim Customer"
+          TopLeft="230.909090909091,78.818181818182" />
         <NodeLayout
-          Size="160,42"
-          Id="Package\Extract\Extract Products"
-          TopLeft="226,20" />
-        <NodeLayout
-          Size="160,42"
-          Id="Package\Extract\Extract Stocks"
-          TopLeft="20,91" />
-        <NodeLayout
-          Size="160,42"
-          Id="Package\Extract\Extract Stores"
-          TopLeft="18,165.090909090909" />
-        <NodeLayout
-          Size="160,42"
-          Id="Package\Extract\Extract Orders"
-          TopLeft="21,243.111111111111" />
-        <NodeLayout
-          Size="160,42"
-          Id="Package\Extract\Extract Customers"
-          TopLeft="228,88" />
-        <NodeLayout
-          Size="160,42"
-          Id="Package\Extract\Extract Staffs"
-          TopLeft="229,165" />
-        <NodeLayout
-          Size="160,42"
-          Id="Package\Extract\Extract Order Items"
-          TopLeft="233,241" />
-        <NodeLayout
-          Size="160,42"
-          Id="Package\Extract\Extract Brands"
-          TopLeft="16.1818181818182,321.474747474748" />
-        <ContainerLayout
-          HeaderHeight="43"
-          IsExpanded="True"
-          PanelSize="442,418"
-          Size="442,461"
-          Id="Package\Extract"
-          TopLeft="142.227272727273,357.19696969697" />
-        <NodeLayout
-          Size="183,42"
-          Id="Package\Dimensiones\Dim Product"
-          TopLeft="20.9090909090909,17.3636363636363" />
-        <NodeLayout
-          Size="183,42"
+          Size="183.092783505155,41.5670103092784"
           Id="Package\Dimensiones\Dim Order"
           TopLeft="20.9090909090909,77.5454545454544" />
         <NodeLayout
-          Size="183,42"
+          Size="183.092783505155,41.5670103092784"
+          Id="Package\Dimensiones\Dim Product"
+          TopLeft="20.9090909090909,17.3636363636363" />
+        <NodeLayout
+          Size="183.092783505155,41.5670103092784"
           Id="Package\Dimensiones\Dim Staff"
           TopLeft="19.0909090909091,139.545454545455" />
         <NodeLayout
-          Size="183,42"
+          Size="183.092783505155,41.5670103092784"
           Id="Package\Dimensiones\Dim Store"
           TopLeft="230,17.0000000000002" />
-        <NodeLayout
-          Size="183,42"
-          Id="Package\Dimensiones\Dim Customer"
-          TopLeft="230.909090909091,78.818181818182" />
         <ContainerLayout
           HeaderHeight="43"
           IsExpanded="True"
-          PanelSize="440,237"
-          Size="440,280"
+          PanelSize="440.412371134021,237.525773195877"
+          Size="440.412371134021,280.082474226805"
           Id="Package\Dimensiones"
           TopLeft="141.568181818182,846.5" />
+        <NodeLayout
+          Size="160.329896907217,41.5670103092784"
+          Id="Package\Extract\Extract Brands"
+          TopLeft="16.1818181818182,321.474747474748" />
+        <NodeLayout
+          Size="160.329896907217,41.5670103092784"
+          Id="Package\Extract\Extract Categories"
+          TopLeft="21,18.9090909090909" />
+        <NodeLayout
+          Size="160.329896907217,41.5670103092784"
+          Id="Package\Extract\Extract Customers"
+          TopLeft="228,88" />
+        <NodeLayout
+          Size="160.329896907217,41.5670103092784"
+          Id="Package\Extract\Extract Order Items"
+          TopLeft="233,241" />
+        <NodeLayout
+          Size="160.329896907217,41.5670103092784"
+          Id="Package\Extract\Extract Orders"
+          TopLeft="21,243.111111111111" />
+        <NodeLayout
+          Size="160.329896907217,41.5670103092784"
+          Id="Package\Extract\Extract Products"
+          TopLeft="226,20" />
+        <NodeLayout
+          Size="160.329896907217,41.5670103092784"
+          Id="Package\Extract\Extract Staffs"
+          TopLeft="229,165" />
+        <NodeLayout
+          Size="160.329896907217,41.5670103092784"
+          Id="Package\Extract\Extract Stocks"
+          TopLeft="20,91" />
+        <NodeLayout
+          Size="160.329896907217,41.5670103092784"
+          Id="Package\Extract\Extract Stores"
+          TopLeft="18,165.090909090909" />
         <ContainerLayout
           HeaderHeight="43"
           IsExpanded="True"
-          PanelSize="440,194"
-          Size="440,237"
+          PanelSize="442.39175257732,418.639175257732"
+          Size="442.39175257732,461.19587628866"
+          Id="Package\Extract"
+          TopLeft="142.227272727273,357.19696969697" />
+        <NodeLayout
+          Size="129.649484536083,41.5670103092784"
+          Id="Package\Hechos\Fact Sales"
+          TopLeft="20.4999991059303,13.9211510730386" />
+        <NodeLayout
+          Size="147.463917525774,41.5670103092784"
+          Id="Package\Hechos\Fact Inventory"
+          TopLeft="184.829878280766,14.649477085502" />
+        <ContainerLayout
+          HeaderHeight="43"
+          IsExpanded="True"
+          PanelSize="455.257731958763,145.484536082475"
+          Size="455.257731958763,188.041237113403"
           Id="Package\Hechos"
-          TopLeft="141.5,1200.5" />
+          TopLeft="127.500000834465,1188.50000071526" />
         <EdgeLayout
           Id="Package.PrecedenceConstraints[Constraint]"
           TopLeft="362.397727272727,818.19696969697">
@@ -409,18 +452,18 @@
         </EdgeLayout>
         <EdgeLayout
           Id="Package.PrecedenceConstraints[Constraint 1]"
-          TopLeft="361.534090909091,1126.5">
+          TopLeft="358.451617099519,1126.5824742268">
           <EdgeLayout.Curve>
             <mssgle:Curve
               StartConnector="{assembly:Null}"
-              EndConnector="0,74"
+              EndConnector="0,61.9175264884516"
               Start="0,0"
-              End="0,66.5">
+              End="0,54.4175264884516">
               <mssgle:Curve.Segments>
                 <mssgle:SegmentCollection
                   Capacity="5">
                   <mssgle:LineSegment
-                    End="0,66.5" />
+                    End="0,54.4175264884516" />
                 </mssgle:SegmentCollection>
               </mssgle:Curve.Segments>
             </mssgle:Curve>
