@@ -8,7 +8,7 @@
       <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramLayout</Name>
       <Value>
         <dds xmlns="">
-          <diagram fontclsid="{0BE35203-8F91-11CE-9DE3-00AA004BB851}" mouseiconclsid="{0BE35204-8F91-11CE-9DE3-00AA004BB851}" defaultlayout="MSDDS.Rectilinear" defaultlineroute="MSDDS.Rectilinear" version="7" nextobject="20" scale="100" pagebreakanchorx="0" pagebreakanchory="0" pagebreaksizex="0" pagebreaksizey="0" scrollleft="-1481" scrolltop="5368" gridx="150" gridy="150" marginx="5000" marginy="5000" zoom="75" x="19875" y="13381" backcolor="2039583" defaultpersistence="2" PrintPageNumbersMode="3" PrintMarginTop="0" PrintMarginBottom="635" PrintMarginLeft="0" PrintMarginRight="0" marqueeselectionmode="0" mousepointer="0" snaptogrid="0" autotypeannotation="1" showscrollbars="1" viewpagebreaks="0" donotforceconnectorsbehindshapes="1" backpictureclsid="{00000000-0000-0000-0000-000000000000}">
+          <diagram fontclsid="{0BE35203-8F91-11CE-9DE3-00AA004BB851}" mouseiconclsid="{0BE35204-8F91-11CE-9DE3-00AA004BB851}" defaultlayout="MSDDS.Rectilinear" defaultlineroute="MSDDS.Rectilinear" version="7" nextobject="20" scale="100" pagebreakanchorx="0" pagebreakanchory="0" pagebreaksizex="0" pagebreaksizey="0" scrollleft="-1481" scrolltop="5368" gridx="150" gridy="150" marginx="5000" marginy="5000" zoom="75" x="17675" y="12752" backcolor="2039583" defaultpersistence="2" PrintPageNumbersMode="3" PrintMarginTop="0" PrintMarginBottom="635" PrintMarginLeft="0" PrintMarginRight="0" marqueeselectionmode="0" mousepointer="0" snaptogrid="0" autotypeannotation="1" showscrollbars="1" viewpagebreaks="0" donotforceconnectorsbehindshapes="1" backpictureclsid="{00000000-0000-0000-0000-000000000000}">
             <font>
               <ddsxmlobjectstreamwrapper binary="010000009001f13e0100065461686f6d61" />
             </font>
@@ -374,7 +374,18 @@
         <Attribute dwd:design-time-name="fe6380fa-b24d-48ce-a132-0279ccb50e59">
           <AttributeID>Product Key</AttributeID>
         </Attribute>
+        <Attribute dwd:design-time-name="139369f5-1d1a-41fd-8fc4-db55d0cbedda">
+          <AttributeID>Brand Name</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="3a99e05e-3006-440e-9bb4-ad9e1160ea52">
+          <AttributeID>Category Name</AttributeID>
+        </Attribute>
       </Attributes>
+      <Hierarchies>
+        <Hierarchy dwd:design-time-name="72c35309-9cbb-4d0f-874b-50eb89cba65b">
+          <HierarchyID>Hierarchy</HierarchyID>
+        </Hierarchy>
+      </Hierarchies>
     </Dimension>
     <Dimension dwd:design-time-name="d09aca3e-525f-4e62-969b-093784a91a39">
       <ID>Dim Staff</ID>
@@ -404,7 +415,21 @@
         <Attribute dwd:design-time-name="b588c71e-c036-4486-98d9-91c6cf3aee6a">
           <AttributeID>Date Key</AttributeID>
         </Attribute>
+        <Attribute dwd:design-time-name="e8f053b8-b128-41f4-81ae-c7d752333f65">
+          <AttributeID>Year</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="f4799c45-d948-4156-856d-275038aef5cc">
+          <AttributeID>Quarter</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="495c574b-f23c-43b1-a99d-3e19525e43d6">
+          <AttributeID>Month</AttributeID>
+        </Attribute>
       </Attributes>
+      <Hierarchies>
+        <Hierarchy dwd:design-time-name="c6b77e16-ecee-465b-8057-3e2ddd3a6b7d">
+          <HierarchyID>Hierarchy</HierarchyID>
+        </Hierarchy>
+      </Hierarchies>
     </Dimension>
     <Dimension dwd:design-time-name="a15820e4-c8aa-4f78-995a-e3d8c017d870">
       <ID>Required Date</ID>
@@ -414,7 +439,21 @@
         <Attribute dwd:design-time-name="5b492de5-ec24-4771-bc9e-3e6d56bd633c">
           <AttributeID>Date Key</AttributeID>
         </Attribute>
+        <Attribute dwd:design-time-name="edb13331-b3f4-49d6-99da-7b825e1e78ab">
+          <AttributeID>Year</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="4a7e67f2-d1f8-4b05-a3a1-796e5b2bb580">
+          <AttributeID>Quarter</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="e73b8051-0afe-43eb-bfaf-f0ee19310af0">
+          <AttributeID>Month</AttributeID>
+        </Attribute>
       </Attributes>
+      <Hierarchies>
+        <Hierarchy dwd:design-time-name="cf37a7f3-6cea-464b-9e2e-ad1beb1d1f68">
+          <HierarchyID>Hierarchy</HierarchyID>
+        </Hierarchy>
+      </Hierarchies>
     </Dimension>
     <Dimension dwd:design-time-name="0d7c6139-3a23-4603-b9f3-8c93a429ed67">
       <ID>Order Date</ID>
@@ -424,7 +463,21 @@
         <Attribute dwd:design-time-name="2bcde3b1-f293-40c9-bbc0-7487d7a286b4">
           <AttributeID>Date Key</AttributeID>
         </Attribute>
+        <Attribute dwd:design-time-name="93e0042e-b307-491c-839f-bdf474ab4651">
+          <AttributeID>Year</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="cc9de80f-d386-4949-a649-32ad54f04e01">
+          <AttributeID>Quarter</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="98738bf9-4c39-4726-90f1-c9e4d829f881">
+          <AttributeID>Month</AttributeID>
+        </Attribute>
       </Attributes>
+      <Hierarchies>
+        <Hierarchy dwd:design-time-name="dcedd8b5-0a48-4c77-a55b-0686a5988ede">
+          <HierarchyID>Hierarchy</HierarchyID>
+        </Hierarchy>
+      </Hierarchies>
     </Dimension>
     <Dimension dwd:design-time-name="1e3c916f-f878-4497-9894-9022fa42c488">
       <ID>Dim Customer</ID>
@@ -444,7 +497,21 @@
         <Attribute dwd:design-time-name="2f058e8f-3ed6-4f37-bd66-1db4918f8784">
           <AttributeID>Date Key</AttributeID>
         </Attribute>
+        <Attribute dwd:design-time-name="f3594043-36f8-43b0-8cba-72c6d5303b1f">
+          <AttributeID>Year</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="93032e7a-6e66-41fb-a8e4-72ba2e2ca891">
+          <AttributeID>Quarter</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="1b223f35-65e1-415c-9259-df67197d71bf">
+          <AttributeID>Month</AttributeID>
+        </Attribute>
       </Attributes>
+      <Hierarchies>
+        <Hierarchy dwd:design-time-name="69efe4d0-484d-4b0d-854a-745b374e7d70">
+          <HierarchyID>Hierarchy</HierarchyID>
+        </Hierarchy>
+      </Hierarchies>
     </Dimension>
   </Dimensions>
   <MeasureGroups>
